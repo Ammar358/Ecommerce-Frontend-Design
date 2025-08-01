@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Star Rating with Checkbox</title>
+  <style>
+    body {
+      background-color: #f0f4f8;
+      font-family: Arial, sans-serif;
+    }
+
+    .rating-row {
+      display: flex;
+      align-items: center;
+      margin: 10px 0;
+    }
+
+    .stars {
+      display: flex;
+      direction: row;
+      cursor: pointer;
+      margin-left: 10px;
+    }
+
+    .star {
+      font-size: 24px;
+      color: #ccc;
+      transition: color 0.2s;
+    }
+
+    .star.checked {
+      color: orange;
+    }
+
+    input[type="checkbox"] {
+      width: 16px;
+      height: 16px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Repeat this block for each rating row -->
+  <div class="rating-row">
+    <input type="checkbox">
+    <div class="stars" data-rating="0">
+      <span class="star" data-value="1">&#9733;</span>
+      <span class="star" data-value="2">&#9733;</span>
+      <span class="star" data-value="3">&#9733;</span>
+      <span class="star" data-value="4">&#9733;</span>
+      <span class="star" data-value="5">&#9733;</span>
+    </div>
+  </div>
+
+  <div class="rating-row">
+    <input type="checkbox">
+    <div class="stars" data-rating="0">
+      <span class="star" data-value="1">&#9733;</span>
+      <span class="star" data-value="2">&#9733;</span>
+      <span class="star" data-value="3">&#9733;</span>
+      <span class="star" data-value="4">&#9733;</span>
+      <span class="star" data-value="5">&#9733;</span>
+    </div>
+  </div>
+
+  <div class="rating-row">
+    <input type="checkbox">
+    <div class="stars" data-rating="0">
+      <span class="star" data-value="1">&#9733;</span>
+      <span class="star" data-value="2">&#9733;</span>
+      <span class="star" data-value="3">&#9733;</span>
+      <span class="star" data-value="4">&#9733;</span>
+      <span class="star" data-value="5">&#9733;</span>
+    </div>
+  </div>
+
+  <div class="rating-row">
+    <input type="checkbox">
+    <div class="stars" data-rating="0">
+      <span class="star" data-value="1">&#9733;</span>
+      <span class="star" data-value="2">&#9733;</span>
+      <span class="star" data-value="3">&#9733;</span>
+      <span class="star" data-value="4">&#9733;</span>
+      <span class="star" data-value="5">&#9733;</span>
+    </div>
+  </div>
+
+  <script>
+    document.querySelectorAll('.stars').forEach(starGroup => {
+      const stars = starGroup.querySelectorAll('.star');
+      stars.forEach(star => {
+        star.addEventListener('click', () => {
+          const rating = star.getAttribute('data-value');
+          starGroup.setAttribute('data-rating', rating);
+
+          stars.forEach(s => {
+            s.classList.remove('checked');
+            if (s.getAttribute('data-value') <= rating) {
+              s.classList.add('checked');
+            }
+          });
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>
