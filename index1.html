@@ -8,14 +8,18 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
 </head>
 <body>
     <header>
         <div class="wrapper1">
             <div class="line-svg">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" viewBox="0 0 24 24" fill="none">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M4 5C3.44772 5 3 5.44772 3 6C3 6.55228 3.44772 7 4 7H20C20.5523 7 21 6.55228 21 6C21 5.44772 20.5523 5 20 5H4ZM7 12C7 11.4477 7.44772 11 8 11H20C20.5523 11 21 11.4477 21 12C21 12.5523 20.5523 13 20 13H8C7.44772 13 7 12.5523 7 12ZM13 18C13 17.4477 13.4477 17 14 17H20C20.5523 17 21 17.4477 21 18C21 18.5523 20.5523 19 20 19H14C13.4477 19 13 18.5523 13 18Z" fill="#000000"/>
+                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 19.5 3 12m0 0 7.5-7.5M3 12h18" />
                 </svg>
+            </div>
+            <div class="Mobile-Accessory">
+                <h3>Mobile Accessory</h3>
             </div>
             <div class="logo">
                 <a href="./index.html"><img src="./logo-colored.png" alt=""></a>
@@ -210,6 +214,22 @@
                     </select>
                 </div>
             </div>
+            <div class="mobile-filters">
+                <div class="top-bar">
+                    <button class="dropdown">Sort: Newest</button>
+                    <button class="btn">Filter (3)</button>
+                    <div class="view-toggle">
+                        <button>▦</button>
+                        <button>☰</button>
+                    </div>
+                </div>
+
+                <div class="filters">
+                    <div class="filter-tag">Huawei <span>✕</span></div>
+                    <div class="filter-tag">Apple <span>✕</span></div>
+                    <div class="filter-tag">64GB <span>✕</span></div>
+                </div>
+            </div>
 
             <div class="product-card1">
                 <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwVoq9QQyZM3bF3S8r9SP5U_l534gnvmjf_g&s" alt="Canon Camera">
@@ -312,6 +332,44 @@
         </main>
     </div>
 
+    <div class="related-products">
+        <h2>You may also like</h2>
+        <div class="swiper mySwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide">
+                    <img src="./1234.png" alt="product5">
+                    <p>Xiaomi Redmi 8 Original</p>
+                    <span>$32.00–$40.00</span>
+                </div>
+                <div class="swiper-slide">
+                    <img src="./image 95.png" alt="product5" style="width: 80%; height: 80%;">
+                    <p>Xiaomi Redmi 8 Original</p>
+                    <span>$32.00–$40.00</span>
+                </div>
+                <div class="swiper-slide">
+                    <img src="./image 86.png" alt="Product5">
+                    <p>Xiaomi Redmi 8 Original</p>
+                    <span>$32.00–$40.00</span>
+                </div>
+                <div class="swiper-slide">
+                    <img src="./Bitmap12.png" alt="Product5">
+                    <p>Xiaomi Redmi 8 Original</p>
+                    <span>$32.00–$40.00</span>
+                </div>
+                <div class="swiper-slide">
+                    <img src="./image 85.png" alt="Product5">
+                    <p>Xiaomi Redmi 8 Original</p>
+                    <span>$32.00–$40.00</span>
+                </div>
+                <div class="swiper-slide">
+                    <img src="./rasm.png" alt="Product5">
+                    <p>Xiaomi Redmi 8 Original</p>
+                    <span>$32.00–$40.00</span>
+                </div>
+            </div>    
+        </div>
+    </div>
+
     <div class="wrapper11">
         <div class="newsletter-section">
             <h2>Subscribe on our newsletter</h2>
@@ -398,6 +456,10 @@
         </div>
     </div>
 
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+
     <script>
     document.querySelectorAll('.stars').forEach(starGroup => {
       const stars = starGroup.querySelectorAll('.star');
@@ -415,6 +477,26 @@
         });
       });
     });
+
+    var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 6,
+        spaceBetween: 40,
+        breakpoints: {
+            0: {
+                slidesPerView: 2,
+                spaceBetween: 10,
+            },
+            749: {
+                slidesPerView: 3,
+                spaceBetween: 10,
+            },
+            991: {
+                slidesPerView: 0,
+                spaceBetween: 30,
+            },
+        },
+    });
+
   </script>
 </body>
 </html>

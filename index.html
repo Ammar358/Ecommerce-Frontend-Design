@@ -8,16 +8,19 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
 </head>
 <body>
     <header>
         <div class="wrapper1">
             <div class="line-svg">
-                <svg xmlns="http://www.w3.org/2000/svg" width="20px" height="20px" viewBox="0 0 24 24" fill="none">
-                    <path fill-rule="evenodd" clip-rule="evenodd" d="M4 5C3.44772 5 3 5.44772 3 6C3 6.55228 3.44772 7 4 7H20C20.5523 7 21 6.55228 21 6C21 5.44772 20.5523 5 20 5H4ZM7 12C7 11.4477 7.44772 11 8 11H20C20.5523 11 21 11.4477 21 12C21 12.5523 20.5523 13 20 13H8C7.44772 13 7 12.5523 7 12ZM13 18C13 17.4477 13.4477 17 14 17H20C20.5523 17 21 17.4477 21 18C21 18.5523 20.5523 19 20 19H14C13.4477 19 13 18.5523 13 18Z" fill="#000000"/>
-                </svg>
+                <a href="./menu.html">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5" />
+                    </svg>
+                </a>
             </div>
-            <div class="logo">
+            <div class="logo1">
                 <img src="./logo-colored.png" alt="">
             </div>
             <form class="search-bar" action="#" method="GET">
@@ -138,6 +141,7 @@
                     <span class="discount">-25%</span>
                 </div>
             </div>
+
         </div>
     </div>
     <div class="wrapper6">
@@ -240,6 +244,119 @@
             </div>
         </div>
     </div>
+     
+    <div class="mobile-section">
+        <div class="section-header1">
+            <div>
+                <h3>Deals and offers</h3>
+                <p>Electronic equipments</p>
+            </div>
+            <div class="countdown">
+                <div class="time-box"><span>13</span><small>Hour</small></div>
+                <div class="time-box"><span>34</span><small>Min</small></div>
+                <div class="time-box"><span>56</span><small>Sec</small></div>
+            </div>
+        </div>
+
+        <div class="swiper dealsSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide product-card">
+                    <img src="./smartwatches.jpeg" alt="Smart watch">
+                    <p>Smart watches</p>
+                    <span class="discount">-25%</span>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Headphone.jpeg" alt="Headphone">
+                    <p>Headphone</p>
+                    <span class="discount">-25%</span>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Laptop.jpeg" alt="Laptop">
+                    <p>Laptop</p>
+                    <span class="discount">-25%</span>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Shoes9.jpeg" alt="Shoes">
+                    <p>Shoes</p>
+                    <span class="discount">-25%</span>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Bag.jpeg" alt="Bag">
+                    <p>Bag</p>
+                    <span class="discount">-25%</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="mobile-section">
+        <h3>Home and outdoor</h3>
+        <div class="swiper homeSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide product-card">
+                    <img src="./Bag.jpeg" alt="Bag">
+                    <p>Bag</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Sofa.jpeg" alt="Sofa">
+                    <p>Sofa</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Table.jpeg" alt="Table">
+                    <p>Table</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Lamp.jpeg" alt="Lamp">
+                    <p>Lamp</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Chair.jpeg" alt="Chair">
+                    <p>Chair</p>
+                    <p>From USD 19</p>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="source-link">Source now →</a>
+    </div>
+
+    <div class="mobile-section">
+        <h3>Consumer electronics</h3>
+        <div class="swiper electronicsSwiper">
+            <div class="swiper-wrapper">
+                <div class="swiper-slide product-card">
+                    <img src="./Phone.jpeg" alt="Phone">
+                    <p>Phone</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Table.jpeg" alt="Tablet">
+                    <p>Tablet</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Laptop.jpeg" alt="Laptop">
+                    <p>Laptop</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Camera.jpeg" alt="Camera">
+                    <p>Camera</p>
+                    <p>From USD 19</p>
+                </div>
+                <div class="swiper-slide product-card">
+                    <img src="./Watch.jpeg" alt="Watch">
+                    <p>Watch</p>
+                    <p>From USD 19</p>
+                </div>
+            </div>
+        </div>
+        <a href="#" class="source-link">Source now →</a>
+    </div>
+
     <div class="inquiry">
         <img src="./Section-inquiry.png" alt="Full width image" class="fullscreen-image" />
     </div>
@@ -327,6 +444,7 @@
                 </button>
             </div>
         </div>
+
     </div>
     <div class="wrapper9">
         <h2>Our extra services</h2>
@@ -487,5 +605,24 @@
             </div>
         </div>
     </div>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script>
+        var swiper1 = new Swiper(".dealsSwiper", {
+            slidesPerView: 2,
+            spaceBetween: 5,
+        });
+
+        var swiper2 = new Swiper(".homeSwiper", {
+            slidesPerView: 2,
+            spaceBetween: 5,
+        });
+
+        var swiper3 = new Swiper(".electronicsSwiper", {
+            slidesPerView: 2,
+            spaceBetween: 5,
+        });
+    </script>
 </body>
 </html>

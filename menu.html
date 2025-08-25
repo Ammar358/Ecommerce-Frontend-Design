@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mobile Sidebar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Inter", sans-serif;
+      background: #f0f0f0;
+    }
+
+    .sidebar {
+      width: 280px;
+      height: 100vh;
+      background: #fff;
+      position: fixed;
+      top: 0;
+      left: 0;
+      box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+      overflow-y: auto;
+    }
+
+    .sidebar-header {
+      background: #f8f9fa;
+      padding: 15px;
+      display: flex;
+      align-items: center;
+      position: relative;
+    }
+
+    .sidebar-header img {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      margin-right: 10px;
+      background: #e0e0e0;
+    }
+
+    .sidebar-header a {
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+    }
+
+    .sidebar-header .close-btn {
+      position: absolute;
+      right: 15px;
+      top: 15px;
+      font-size: 18px;
+      color: #666;
+      cursor: pointer;
+    }
+    .sidebar-header svg{
+      width: 40px;
+      height: 40px;
+    }
+
+    .sidebar-menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .sidebar-menu li {
+      display: flex;
+      align-items: center;
+      padding: 12px 20px;
+      font-size: 15px;
+      color: #333;
+      cursor: pointer;
+    }
+
+    .sidebar-menu li i {
+      margin-right: 12px;
+      font-size: 18px;
+      color: #6c757d;
+      width: 20px;
+      text-align: center;
+    }
+
+    .divider {
+      border-top: 1px solid #e5e5e5;
+      margin: 8px 0;
+    }
+
+    .sidebar-footer {
+      border-top: 1px solid #e5e5e5;
+      padding: 15px 20px;
+    }
+
+    .sidebar-footer a {
+      display: block;
+      text-decoration: none;
+      color: #333;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+  </style>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="sidebar">
+    <div class="sidebar-header">
+      <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M17.982 18.725A7.488 7.488 0 0 0 12 15.75a7.488 7.488 0 0 0-5.982 2.975m11.963 0a9 9 0 1 0-11.963 0m11.963 0A8.966 8.966 0 0 1 12 21a8.966 8.966 0 0 1-5.982-2.275M15 9.75a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
+      </svg>
+
+      <div>
+        <a href="#">Sign in</a> | <a href="#">Register</a>
+      </div>
+      <span class="close-btn">&times;</span>
+    </div>
+
+    <ul class="sidebar-menu">
+      <li><i class="fa fa-home"></i> Home</li>
+      <li><i class="fa fa-list"></i> Categories</li>
+      <li><i class="fa fa-heart"></i> Favorites</li>
+      <li><i class="fa fa-box"></i> My orders</li>
+      <div class="divider"></div>
+      <li><i class="fa fa-globe"></i> English | USD</li>
+      <li><i class="fa fa-headphones"></i> Contact us</li>
+      <li><i class="fa fa-building"></i> About</li>
+      <div class="divider"></div>
+    </ul>
+
+    <div class="sidebar-footer">
+      <a href="#">User agreement</a>
+      <a href="#">Partnership</a>
+      <a href="#">Privacy policy</a>
+    </div>
+  </div>
+
+</body>
+</html>
